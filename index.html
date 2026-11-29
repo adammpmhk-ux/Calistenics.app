@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Cali Quest">
+<meta name="theme-color" content="#F2F6F3"><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><title>Calisthénie Quest</title>
+<style>
+:root{--bg:#F2F6F3;--ink:#22303C;--mut:#7A8894;--ac:#3E9C8C;--ln:#E1EAE5}
+*{box-sizing:border-box}body{margin:0;font:16px ui-rounded,"SF Pro Rounded",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:calc(env(safe-area-inset-top) + 12px) 14px calc(96px + env(safe-area-inset-bottom))}
+h1{font-size:24px;margin:4px 2px 12px}h2{font-size:17px;margin:18px 2px 8px}.mut{color:var(--mut);font-size:14px}
+.card{background:#fff;border-radius:20px;padding:14px;margin:10px 0;box-shadow:0 2px 10px #2a4a3a14}
+.top{display:flex;gap:14px;align-items:center}.top>div{flex:1}
+.rk{display:inline-grid;place-items:center;min-width:48px;height:48px;padding:0 6px;border-radius:15px;font-weight:800;color:#fff;background:var(--c,#9AA7B1);box-shadow:inset 0 -4px #0002}
+.rk.big{min-width:76px;height:76px;font-size:30px;border-radius:24px}
+[data-l=D]{--c:#5B9BD5}[data-l=C]{--c:#4FB286}[data-l=B]{--c:#8E7CC3}[data-l=A]{--c:#F08A4B}[data-l=S]{--c:#E3A83A}.rk.ss{background:linear-gradient(135deg,#E3A83A,#E86AA0)}
+.bar{height:10px;border-radius:9px;background:var(--ln);overflow:hidden;margin:7px 0 3px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#7ACBBB,var(--ac));border-radius:9px}
+.lock{opacity:.6}
+input,select,textarea{font:inherit;width:100%;padding:11px;border:1.5px solid var(--ln);border-radius:12px;background:#fff;margin:4px 0;color:var(--ink)}
+button{font:inherit;border:0;border-radius:14px;padding:12px 16px;background:#E3F1EC;color:#1F5D51;font-weight:700}
+button.big{width:100%;background:var(--ac);color:#fff;margin-top:8px;box-shadow:inset 0 -4px #0002}
+.row{display:flex;gap:6px;align-items:center;margin:6px 0}.row span{flex:1.6;font-size:14px}.row input{flex:1;min-width:0;padding:8px}.row button{padding:8px 10px}
+.warn{background:#FFF3DC;border-radius:12px;padding:4px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#fffffff2;backdrop-filter:blur(10px);padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--ln)}
+nav button{flex:1;background:none;color:var(--mut);font-size:11px;padding:6px 0}nav button b{display:block;font-size:20px}nav button.on{color:var(--ac)}
+details summary{cursor:pointer;color:var(--ac);font-size:14px;margin-top:6px}.chip{display:inline-flex;align-items:center;gap:4px;margin:3px 4px 3px 0;font-size:13px}
+.ok{color:var(--ac);font-weight:700}#toast{position:fixed;left:14px;right:14px;top:calc(env(safe-area-inset-top) + 8px);background:#22303C;color:#fff;padding:12px;border-radius:14px;display:none;z-index:9}
+</style></head><body><div id="toast"></div><div id="app"></div><nav id="nav"></nav>
+<script src="app.js"></script>
+<script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+</body></html>
